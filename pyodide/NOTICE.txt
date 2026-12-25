@@ -1,0 +1,2 @@
+Pyodide 314.0.8 (MPL-2.0), unmodified. Source: https://github.com/pyodide/pyodide/tree/314.0.8
+Includes CPython and its standard library (PSF-2.0). Source: https://www.python.org
